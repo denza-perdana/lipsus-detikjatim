@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Racun di Secangkir Teh: Kasus Pembunuhan Berantai Nganjuk</title>
+<meta name="claude:search" content="Longform scrollytelling berbahasa Indonesia tentang kasus pembunuhan berantai dengan racun tikus di Nganjuk, Jawa Timur (2011–2012). Berisi animasi 23 korban, peta skematis asal korban, garis waktu interaktif, dan grafik vonis. Palet ramah buta warna.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1722;--panel:#182333;--text:#f1f3f5;--mute:#a9b4c2;--line:#33445a;
+--tewas:#D55E00;--selamat:#56B4E9;--netral:#E69F00;--hijau:#009E73;--ungu:#CC79A7;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#faf8f4;--panel:#ffffff;--text:#16202c;--mute:#4d5b6b;--line:#cfd6de;--tewas:#B34700;--selamat:#0072B2;--netral:#9A6A00;--hijau:#007353;--ungu:#A24E80}}
+:root[data-theme="light"]{--bg:#faf8f4;--panel:#ffffff;--text:#16202c;--mute:#4d5b6b;--line:#cfd6de;--tewas:#B34700;--selamat:#0072B2;--netral:#9A6A00;--hijau:#007353;--ungu:#A24E80}
+:root[data-theme="dark"]{--bg:#0f1722;--panel:#182333;--text:#f1f3f5;--mute:#a9b4c2;--line:#33445a;--tewas:#D55E00;--selamat:#56B4E9;--netral:#E69F00;--hijau:#009E73;--ungu:#CC79A7}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Montserrat,system-ui,sans-serif;line-height:1.75;font-size:17px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2{font-family:'Playfair Display',Georgia,serif;line-height:1.15;margin:0 0 .6em}
+.prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:0;background:var(--netral);z-index:40}
+.tema{position:fixed;right:12px;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:40;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:20px;padding:6px 12px;font:500 12px Montserrat;cursor:pointer}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:80px 6vw;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2.4rem,8vw,5.5rem);font-weight:900;max-width:14ch}
+.hero p{max-width:34em;color:var(--mute);font-size:1.1rem}
+.kicker{letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;font-weight:700;color:var(--netral);margin-bottom:1em}
+.cup{position:absolute;right:6vw;bottom:10vh;width:min(32vw,220px);opacity:.9}
+.steam{stroke-dasharray:6 8;animation:up 3s linear infinite}
+@keyframes up{to{stroke-dashoffset:-56}}
+.scroll{position:absolute;bottom:24px;left:6vw;font-size:.8rem;color:var(--mute);animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.wrap{max-width:680px;margin:0 auto;padding:60px 6vw}
+.wrap p{margin:0 0 1.4em}
+.note{border-left:4px solid var(--ungu);background:var(--panel);padding:16px 20px;font-size:.92rem;border-radius:0 8px 8px 0}
+.scrolly{position:relative;padding:0 4vw}
+.stage{position:sticky;top:0;height:52vh;display:flex;align-items:center;justify-content:center;background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+.stage svg{width:100%;max-height:100%;max-width:640px}
+.step{min-height:70vh;display:flex;align-items:center;padding:20px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;max-width:520px;margin:0 auto;opacity:.35;transform:translateY(14px);transition:.5s}
+.step.on .card{opacity:1;transform:none}
+.card b{color:var(--netral)}
+.big{font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;line-height:1}
+@media(min-width:900px){.scrolly{display:grid;grid-template-columns:1fr 1.1fr;gap:4vw;max-width:1200px;margin:0 auto}
+.stage{grid-column:2;grid-row:1;top:8vh;height:84vh;border:0;align-self:start}.steps{grid-column:1;grid-row:1}.step{min-height:90vh}}
+.dot{transition:all .8s cubic-bezier(.3,.8,.3,1)}
+.lbl{font:500 11px Montserrat;fill:var(--text)}
+.sec{max-width:760px;margin:0 auto;padding:60px 6vw}
+.tl{display:flex;gap:8px;overflow-x:auto;padding:10px 0 14px}
+.tl button{flex:0 0 auto;background:var(--panel);color:var(--text);border:2px solid var(--line);border-radius:10px;padding:10px 14px;font:500 .8rem Montserrat;cursor:pointer;text-align:left;min-width:120px}
+.tl button[aria-pressed=true]{border-color:var(--netral);background:var(--netral);color:#111}
+.tl small{display:block;opacity:.8}
+.det{background:var(--panel);border-radius:12px;padding:18px 22px;min-height:120px;border:1px solid var(--line)}
+.bar{height:34px;border-radius:6px;display:flex;align-items:center;padding-left:12px;font-weight:700;color:#111;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1);margin:8px 0}
+footer{padding:40px 6vw 80px;text-align:center;color:var(--mute);font-size:.8rem;max-width:760px;margin:0 auto}
+.rv{opacity:0;transform:translateY(20px);transition:.8s}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<button class="tema" id="tema" aria-label="Ganti tema terang/gelap">◐ Tema</button>
+
+<header class="hero">
+  <div class="kicker">Liputan Mendalam · Nganjuk, Jawa Timur</div>
+  <h1>Racun di Secangkir Teh</h1>
+  <p>Sebuah teguk yang terlalu pahit membongkar rangkaian pembunuhan berantai yang berlangsung berbulan-bulan. Dua puluh tiga orang diracun. Lima di antaranya meninggal.</p>
+  <svg class="cup" viewBox="0 0 200 180" aria-hidden="true">
+    <path class="steam" d="M70 60 q-12-20 0-36 M100 60 q-12-20 0-36 M130 60 q-12-20 0-36" fill="none" stroke="#E69F00" stroke-width="4" stroke-linecap="round"/>
+    <path d="M40 80h120v30a60 55 0 0 1-120 0z" fill="none" stroke="#56B4E9" stroke-width="6"/>
+    <path d="M160 92h14a18 18 0 0 1 0 36h-22" fill="none" stroke="#56B4E9" stroke-width="6"/>
+    <path d="M26 168h148" stroke="#56B4E9" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+  <div class="scroll">Gulir ke bawah ↓</div>
+</header>
+
+<section class="wrap">
+  <p class="rv">Rabu, 15 Februari 2012. Di Mapolres Nganjuk, seorang pemuda 24 tahun dihadirkan dalam jumpa pers dengan wajah tertutup. Ia terus menunduk. Polisi mengumumkannya sebagai tersangka pembunuhan berantai: Mujianto, alias Menthok, alias Gentong.</p>
+  <p class="rv">Menurut polisi, ia tinggal serumah dengan pasangannya, Joko, seorang duda di Berbek, Nganjuk. Polisi menyebut motifnya cemburu: Mujianto mengira para korban punya hubungan dengan Joko.</p>
+  <div class="note rv"><b>Catatan redaksi.</b> Pemberitaan awal kasus ini kerap menonjolkan orientasi seksual pelaku seolah-olah itulah penyebab kekerasan. Itu keliru. Cemburu, bukan orientasi seksual, yang disebut sebagai motif, dan cemburu ada pada orang dari orientasi apa pun. Versi ini juga tidak memuat rincian kehidupan seksual pelaku karena tidak relevan dengan peristiwanya. Seluruh keterangan di bawah bersumber dari pengakuan tersangka dan keterangan polisi pada 2012.</div>
+</section>
+
+<section class="scrolly" aria-label="Penjelasan interaktif">
+  <div class="stage">
+    <svg id="vis" viewBox="0 0 600 340" role="img" aria-label="Visual yang berubah mengikuti cerita: 23 korban, status korban, dan peta asal korban"></svg>
+  </div>
+  <div class="steps">
+    <div class="step" data-s="0"><div class="card"><div class="big" data-n="23">0</div><p>orang diracun dengan racun tikus sejak Agustus 2011, menurut pengakuan tersangka. Satu titik mewakili satu orang.</p></div></div>
+    <div class="step" data-s="1"><div class="card"><p><b>18 selamat</b> (lingkaran biru), <b>5 meninggal</b> (kotak oranye-merah). Bentuk dibedakan agar tetap terbaca tanpa bantuan warna.</p><p style="margin:0">Dari seluruh korban, <b>5 dari 23</b> meninggal, atau sekitar <b>22%</b>.</p></div></div>
+    <div class="step" data-s="2"><div class="card"><p>Tiga korban tewas teridentifikasi: <b>Ahyani (46)</b> asal Situbondo, <b>Romadhon (55)</b> dan <b>Sudarno alias Basori (42)</b>, keduanya asal Ngawi. <b>Dua korban lain belum diketahui identitasnya</b> (kotak berongga).</p></div></div>
+    <div class="step" data-s="3"><div class="card"><p>Modusnya: Mujianto mengambil nomor telepon dari ponsel Joko, menghubungi mereka satu per satu, mengajak berkenalan lalu bertemu. <b>Semua korban berasal dari luar Nganjuk</b> dan berprofesi berbeda-beda.</p><p style="margin:0;font-size:.8rem;color:var(--mute)">Peta skematis, bukan peta presisi. Posisi kota dihitung dari koordinat perkiraan.</p></div></div>
+    <div class="step" data-s="4"><div class="card"><p><b>Faiz</b> menjadi titik balik. Ia hanya meminum seteguk teh dan langsung merasa pahit. Tubuhnya lemas, dompet dan ponselnya diambil, lalu ia ditinggalkan. Warga menolongnya. Ia mengingat nomor polisi motor yang menjemputnya di terminal.</p></div></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2 class="rv">Dari seteguk teh ke borgol</h2>
+  <p class="rv">Polisi melacak nomor telepon Faiz dan nomor polisi motor itu, lalu menyebar sketsa wajah. Penangkapan tidak mudah karena barang bukti dan saksi sangat minim. Ketuk tiap titik waktu:</p>
+  <div class="tl" id="tl" role="group" aria-label="Garis waktu"></div>
+  <div class="det" id="det" aria-live="polite"></div>
+</section>
+
+<section class="sec" id="vonis">
+  <h2 class="rv">Tuntutan dan vonis</h2>
+  <p class="rv">Majelis hakim Pengadilan Negeri Nganjuk menjatuhkan hukuman yang lebih berat daripada tuntutan jaksa.</p>
+  <div id="bars">
+    <div class="bar" data-w="8" style="background:var(--selamat)">Tuntutan jaksa: 8 tahun</div>
+    <div class="bar" data-w="9" style="background:var(--netral)">Vonis hakim: 9 tahun</div>
+  </div>
+  <p class="rv" style="font-size:.8rem;color:var(--mute)">Skala 0–9 tahun. Dari penangkapan (Feb 2012) hingga bebas (Agu 2018) berlalu sekitar enam setengah tahun; remisi dan masa tahanan tidak dirinci dalam bahan tulisan.</p>
+  <p class="rv">Mujianto menerima vonis dan mengaku menyesali perbuatannya yang merenggut lima nyawa. Pada 17 Agustus 2018 ia bebas dari Lapas Kelas IIB Nganjuk setelah mendapat remisi Hari Kemerdekaan, bersama sekitar 100 tahanan lain.</p>
+</section>
+
+<footer>Bahan: laporan media 2012–2018 yang diberikan pengguna; angka dan nama dikutip sebagaimana tertulis. Visual dibuat sebagai ilustrasi data, bukan dokumen resmi. Palet mengikuti skema Okabe-Ito yang ramah buta warna. Font: Montserrat (teks), Playfair Display (judul).</footer>
+
+<script>
+const $=s=>document.querySelector(s),NS='http://www.w3.org/2000/svg';
+// tema
+const root=document.documentElement;
+$('#tema').onclick=()=>{const dark=getComputedStyle(root).getPropertyValue('--bg').trim()==='#0f1722';root.dataset.theme=dark?'light':'dark'};
+// progress
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;$('#prog').style.width=(scrollY/h*100)+'%'},{passive:true});
+// reveal
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');if(x.target.id==='bars')bars()}}),{threshold:.3});
+document.querySelectorAll('.rv,#bars').forEach(e=>io.observe(e));
+function bars(){document.querySelectorAll('.bar').forEach(b=>b.style.width=(b.dataset.w/9*100)+'%')}
+// dots
+const vis=$('#vis');
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||vis).appendChild(e);return e}
+const dots=[];const C=6;
+const gx=i=>300-(C-1)*30+(i%C)*60, gy=i=>55+Math.floor(i/C)*62;
+// indeks 0-4 = korban tewas; 0-2 teridentifikasi
+for(let i=0;i<23;i++){
+  const g=el('g',{class:'dot'});g.style.transformOrigin='0 0';
+  const c=el('circle',{r:16,fill:'var(--netral)'},g);
+  const s=el('rect',{x:-15,y:-15,width:30,height:30,rx:3,fill:'var(--tewas)',opacity:0},g);
+  g.style.transform=`translate(${gx(i)}px,${gy(i)}px)`;
+  dots.push({g,c,s});
+}
+const labels=el('g',{opacity:0});
+['Ahyani, 46','Romadhon, 55','Sudarno, 42'].forEach((n,i)=>{const t=el('text',{x:gx(i),y:gy(i)+34,'text-anchor':'middle',class:'lbl'},labels);t.textContent=n});
+// peta skematis
+const map=el('g',{opacity:0});
+const P={Ngawi:[65,76],Nganjuk:[146,112],Kediri:[166,152],Situbondo:[527,132]};
+const MX=[100,40];
+function pt(k){return [P[k][0]+MX[0]-20,P[k][1]+MX[1]]}
+[['Ngawi','Romadhon & Sudarno'],['Situbondo','Ahyani']].forEach(([k,l])=>{
+  const a=pt('Nganjuk'),b=pt(k);
+  const ln=el('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:'var(--tewas)','stroke-width':3,'stroke-dasharray':'6 6'},map);
+  const t=el('text',{x:(a[0]+b[0])/2,y:(a[1]+b[1])/2-(k==='Ngawi'?12:14),'text-anchor':'middle',class:'lbl'},map);t.textContent=l;
+});
+const ph=[el('circle',{r:6,fill:'none',stroke:'var(--selamat)','stroke-width':2},map)];
+Object.keys(P).forEach(k=>{
+  const p=pt(k),n=k==='Nganjuk',kd=k==='Kediri';
+  el('circle',{cx:p[0],cy:p[1],r:n?12:8,fill:n?'var(--netral)':kd?'var(--ungu)':'var(--tewas)',stroke:'var(--bg)','stroke-width':2},map);
+  const t=el('text',{x:p[0],y:p[1]+(n?-20:26),'text-anchor':'middle',class:'lbl','font-weight':700},map);
+  t.textContent=k==='Nganjuk'?'Nganjuk (tempat tinggal pelaku)':k==='Kediri'?'Kediri (asal pelaku)':k;
+});
+// efek denyut pada Nganjuk
+const pulse=el('circle',{cx:pt('Nganjuk')[0],cy:pt('Nganjuk')[1],r:12,fill:'none',stroke:'var(--netral)','stroke-width':2},map);
+pulse.innerHTML='<animate attributeName="r" from="12" to="40" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" from="1" to="0" dur="2s" repeatCount="indefinite"/>';
+const cap=el('text',{x:300,y:320,'text-anchor':'middle',class:'lbl',opacity:.8},map);cap.textContent='Ilustrasi skematis posisi kota, bukan peta presisi';
+const faiz=el('g',{opacity:0});
+const ft=el('text',{x:300,y:170,'text-anchor':'middle','font-size':22,'font-family':'Playfair Display',fill:'var(--text)','font-weight':900},faiz);ft.textContent='Satu teguk terlalu pahit.';
+const fs=el('text',{x:300,y:200,'text-anchor':'middle',class:'lbl'},faiz);fs.textContent='Faiz selamat, dan polisi mendapat petunjuk pertama.';
+function setScene(n){
+  const grid=n<=2;
+  dots.forEach((d,i)=>{
+    const dead=i<5;
+    d.c.setAttribute('fill',n>=1&&dead?'var(--tewas)':n>=1?'var(--selamat)':'var(--netral)');
+    d.c.style.opacity=(n>=1&&dead)?0:1;
+    d.s.style.opacity=(n>=1&&dead)?1:0;
+    d.s.setAttribute('fill',n>=2&&i>=3&&i<5?'none':'var(--tewas)');
+    d.s.setAttribute('stroke',n>=2&&i>=3&&i<5?'var(--tewas)':'none');
+    d.s.setAttribute('stroke-width',3);
+    d.g.style.opacity=grid?1:n===3?.12:.0;
+    if(!grid){d.g.style.transform=`translate(${40+(i%12)*20}px,${290-Math.floor(i/12)*20}px) scale(.45)`}
+    else d.g.style.transform=`translate(${gx(i)}px,${gy(i)}px)`;
+  });
+  labels.setAttribute('opacity',n===2?1:0);
+  map.setAttribute('opacity',n===3?1:0);
+  faiz.setAttribute('opacity',n===4?1:0);
+}
+setScene(0);
+const so=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){document.querySelectorAll('.step').forEach(s=>s.classList.remove('on'));x.target.classList.add('on');setScene(+x.target.dataset.s);
+ const b=x.target.querySelector('[data-n]');if(b&&!b.done){b.done=1;let v=0;const t=+b.dataset.n,iv=setInterval(()=>{b.textContent=++v;if(v>=t)clearInterval(iv)},50)}}}),{rootMargin:'-45% 0px -45% 0px'});
+document.querySelectorAll('.step').forEach(s=>so.observe(s));
+// timeline
+const T=[['Agu 2011','Peracunan dimulai','Menurut pengakuan tersangka, peracunan dengan racun tikus berlangsung sejak Agustus 2011 dengan total 23 korban.'],
+['Sebelum Feb 2012','Faiz selamat','Faiz tidak menghabiskan teh beracun karena rasanya pahit. Ia ditolong warga dan mengingat nomor polisi motor pelaku. Dari sini polisi melacak nomor telepon dan kendaraan, lalu menyebar sketsa wajah.'],
+['13 Feb 2012','Penangkapan','Mujianto dibekuk di rumah Joko di Berbek, Nganjuk, dan langsung dibawa ke kantor polisi.'],
+['15 Feb 2012','Jumpa pers','Polres Nganjuk mengumumkan Mujianto, 24 tahun, sebagai tersangka. Wajahnya ditutup. Ia mengaku mengira korban berhubungan dengan pasangannya.'],
+['13 Nov 2012','Vonis 9 tahun','PN Nganjuk menjatuhkan 9 tahun penjara, lebih berat daripada tuntutan jaksa (8 tahun). Mujianto menerima putusan dan menyatakan menyesal.'],
+['17 Agu 2018','Bebas','Setelah remisi Hari Kemerdekaan, Mujianto bebas dari Lapas Kelas IIB Nganjuk bersama sekitar 100 tahanan lain.']];
+const tl=$('#tl');
+T.forEach((t,i)=>{const b=document.createElement('button');b.setAttribute('aria-pressed',i==0);b.innerHTML=`<small>${t[0]}</small>${t[1]}`;
+ b.onclick=()=>{tl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');show(i)};tl.appendChild(b)});
+function show(i){$('#det').innerHTML=`<b style="color:var(--netral)">${T[i][0]}</b><h3 style="margin:.3em 0">${T[i][1]}</h3><p style="margin:0">${T[i][2]}</p>`}
+show(0);
+</script>
+</body>
+</html>
